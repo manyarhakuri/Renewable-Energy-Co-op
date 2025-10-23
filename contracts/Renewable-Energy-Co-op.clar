@@ -334,7 +334,10 @@
     )
 )
 
-(define-public (transfer-energy-tokens (to principal) (amount uint))
+(define-public (transfer-energy-tokens
+        (to principal)
+        (amount uint)
+    )
     (let (
             (sender tx-sender)
             (sender-member (get-member-data sender))
