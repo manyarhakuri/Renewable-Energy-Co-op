@@ -1,0 +1,34 @@
+[project]
+name = 'Renewable-Energy-Co-op'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.Renewable-Energy-Co-op]
+path = 'contracts/Renewable-Energy-Co-op.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.membership-badge]
+path = 'contracts/membership-badge.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.dev-meta]
+path = 'contracts/dev-meta.clar'
+clarity_version = 3
+epoch = 3.1
+
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
